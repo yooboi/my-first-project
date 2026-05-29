@@ -8,3 +8,7 @@ This repository is created to practice GitHub basics such as repositories, commi
 ## Status
 - Initial project setup completed
 - README documentation updated
+
+## Learning Update
+- Practicing GitHub repositories and commits
+- Improving documentation skills
